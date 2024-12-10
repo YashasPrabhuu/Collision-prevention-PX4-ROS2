@@ -6,7 +6,7 @@ Implementation of ROS2 on PX4 phlatform to detect Obstacles and avoide them usin
 - Cube pilot -orange
 - Holybro X500 V2
 ## git repositories and documents referred.
--  ROS2 integration PX4 document
+- ROS2 integration PX4 document
   - https://docs.px4.io/main/en/ros2/user_guide.html
 - Companion computer setup PX4 document.
   - https://docs.px4.io/main/en/companion_computer/pixhawk_rpi.html
