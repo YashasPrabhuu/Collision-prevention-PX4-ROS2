@@ -1,0 +1,20 @@
+[0.357s] Invoking command in '/home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/src/px4_lidarmsg_publisher': PYTHONPATH=/home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/build/px4_lidarmsg_publisher/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_lidarmsg_publisher/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/px4_lidarmsg_publisher build --build-base /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/build/px4_lidarmsg_publisher/build install --record /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/build/px4_lidarmsg_publisher/install.log --single-version-externally-managed install_data
+[0.490s] running egg_info
+[0.490s] writing ../../build/px4_lidarmsg_publisher/px4_lidarmsg_publisher.egg-info/PKG-INFO
+[0.490s] writing dependency_links to ../../build/px4_lidarmsg_publisher/px4_lidarmsg_publisher.egg-info/dependency_links.txt
+[0.490s] writing entry points to ../../build/px4_lidarmsg_publisher/px4_lidarmsg_publisher.egg-info/entry_points.txt
+[0.491s] writing requirements to ../../build/px4_lidarmsg_publisher/px4_lidarmsg_publisher.egg-info/requires.txt
+[0.491s] writing top-level names to ../../build/px4_lidarmsg_publisher/px4_lidarmsg_publisher.egg-info/top_level.txt
+[0.492s] reading manifest file '../../build/px4_lidarmsg_publisher/px4_lidarmsg_publisher.egg-info/SOURCES.txt'
+[0.492s] writing manifest file '../../build/px4_lidarmsg_publisher/px4_lidarmsg_publisher.egg-info/SOURCES.txt'
+[0.492s] running build
+[0.492s] running build_py
+[0.492s] running install
+[0.492s] running install_lib
+[0.493s] running install_data
+[0.493s] running install_egg_info
+[0.494s] removing '/home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_lidarmsg_publisher/lib/python3.10/site-packages/px4_lidarmsg_publisher-0.0.0-py3.10.egg-info' (and everything under it)
+[0.494s] Copying ../../build/px4_lidarmsg_publisher/px4_lidarmsg_publisher.egg-info to /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_lidarmsg_publisher/lib/python3.10/site-packages/px4_lidarmsg_publisher-0.0.0-py3.10.egg-info
+[0.495s] running install_scripts
+[0.506s] writing list of installed files to '/home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/build/px4_lidarmsg_publisher/install.log'
+[0.521s] Invoked command in '/home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/src/px4_lidarmsg_publisher' returned '0': PYTHONPATH=/home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/build/px4_lidarmsg_publisher/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_lidarmsg_publisher/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/px4_lidarmsg_publisher build --build-base /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/build/px4_lidarmsg_publisher/build install --record /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/build/px4_lidarmsg_publisher/install.log --single-version-externally-managed install_data
