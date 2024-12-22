@@ -15,8 +15,8 @@ setup(
     zip_safe=True,
     maintainer='nightfury',
     maintainer_email='yt-235840@hs-weingarten.de',
-    description='TODO: Package description',
-    license='TODO: License declaration',
+    description='Publishing lidar msgs to px4 msgs',
+    license='Apache-2.0',
     tests_require=['pytest'],
     entry_points={
         'console_scripts': [

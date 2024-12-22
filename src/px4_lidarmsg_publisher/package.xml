@@ -3,11 +3,15 @@
 <package format="3">
   <name>px4_lidarmsg_publisher</name>
   <version>0.0.0</version>
-  <description>TODO: Package description</description>
+  <description>Publishing lidar msgs to px4 msgs</description>
   <maintainer email="yt-235840@hs-weingarten.de">nightfury</maintainer>
-  <license>TODO: License declaration</license>
+  <license>Apache-2.0</license>
 
   <depend>rclpy</depend>
+  <depend>px4_msgs</depend>
+  <depend>geometry_msgs</depend>
+  <depend>sensor_msgs</depend>
+
 
   <test_depend>ament_copyright</test_depend>
   <test_depend>ament_flake8</test_depend>
