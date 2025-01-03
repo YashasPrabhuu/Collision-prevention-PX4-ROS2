@@ -6,12 +6,14 @@ Implementation of ROS2 on PX4 platform to detect Obstacles and avoid them using 
 - Cube pilot -orange
 - Holybro X500 V2
 ## Procedure and setup of companion computer
-### Software setup
+## Folder structure and Software setup
 - Flash ubuntu 22.04 server version onto the RPi.
 - Install and set up ROS2 humble base version.
-- Git clone uXRCE-DDS packages.
+- The following folder structure is important to avoid dependency issues.
+- Setting up Micro-XRCE-DDS-Agent
   ```bash
-  sudo apt install git
+  mkdir Obstacle_Avoidance
+  cd Obstacle_Avoidance
   git clone https://github.com/eProsima/Micro-XRCE-DDS-Agent.git
   cd Micro-XRCE-DDS-Agent
   mkdir build
@@ -20,9 +22,19 @@ Implementation of ROS2 on PX4 platform to detect Obstacles and avoid them using 
   make
   sudo make install
   sudo ldconfig /usr/local/lib/
+- Setting up PX4 folder
+  ```bash
+  cd ~/Obstacle_Avoidance
+  git clone https://github.com/PX4/PX4-Autopilot.git --recursive
+  bash ./PX4-Autopilot/Tools/setup/ubuntu.sh
+  cd PX4-Autopilot/
+  make px4_sitl
+  
+
+  
 
 
-- Check whether the client side of the uxrce DDS is turned on by typing the following command into the MAVlink console on QGC.If the MAVlink console responds with "service already in process" then your client is running successfully. (Ref: Companion computer setup PX4 document)
+- Check whether the client side of the uxrce DDS is turned on by typing the following command into the MAVlink console on QGC.If the MAVlink console responds with "service already in process, " your client is running successfully. (Ref: Companion computer setup PX4 document)
   ```bash
    uxrce_dds_client start -t serial -d /dev/ttyS3 -b 921600
   
