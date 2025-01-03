@@ -45,9 +45,18 @@ Implementation of ROS2 on PX4 platform to detect Obstacles and avoid them using 
 - Open a new terminal and change to directory PX4 and execute the following command.
   ```bash
   make px4_sitl gz_x500_lidar_2d
-- Open another terminal and change directory to Micro XRCE directory and execute the following command.
+
+![Screenshot from 2025-01-03 15-02-04](https://github.com/user-attachments/assets/ca7a81c3-8a99-4c86-9cb0-5b00440a3b5d)
+
+
+- Open another terminal change the directory to the Micro XRCE directory and execute the following command.
   ```bash
   MicroXRCEAgent udp4 -p 8888
+
+- Open Q-ground control and check that the connection between Gazebo sim and the QGC is established.
+This can be confirmed when topics appear on the Micro xrce terminal or one can "ros2 topic list"
+to check out the topics.
+- Enable joystick input on QGC to control the drone.   
 
 
 ## git repositories and documents referred.
