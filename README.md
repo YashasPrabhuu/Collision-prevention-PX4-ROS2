@@ -41,10 +41,21 @@ Implementation of ROS2 on PX4 platform to detect Obstacles and avoid them using 
       MAV_1_CONFIG = TELEM2
       UXRCE_DDS_CFG = 0 (Disabled)
       SER_TEL2_BAUD = 57600
+## Simulation setup FOR obstacle detection using 2D lidar.
+- Open a new terminal and change to directory PX4 and execute the following command.
+  ```bash
+  make px4_sitl gz_x500_lidar_2d
+- Open another terminal and change directory to Micro XRCE directory and execute the following command.
+  ```bash
+  MicroXRCEAgent udp4 -p 8888
+
+
 ## git repositories and documents referred.
 - ROS2 integration PX4 document
   - https://docs.px4.io/main/en/ros2/user_guide.html
 - Companion computer setup PX4 document.
   - https://docs.px4.io/main/en/companion_computer/pixhawk_rpi.html
 - LD-06 lidar ROS2 setup it repo
-  - https://github.com/ldrobotSensorTeam/ldlidar_stl_ros?tab=readme-ov-file#Instructions 
+  - https://github.com/ldrobotSensorTeam/ldlidar_stl_ros?tab=readme-ov-file#Instructions
+- Collision prevention setup and companion computer param setup
+  - https://docs.px4.io/main/en/computer_vision/collision_prevention.html 
