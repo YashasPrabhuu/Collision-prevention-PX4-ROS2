@@ -8,6 +8,7 @@ setup.py
 ../../build/px4_lidarmsg_publisher/px4_lidarmsg_publisher.egg-info/requires.txt
 ../../build/px4_lidarmsg_publisher/px4_lidarmsg_publisher.egg-info/top_level.txt
 ../../build/px4_lidarmsg_publisher/px4_lidarmsg_publisher.egg-info/zip-safe
+px4_lidarmsg_publisher/Lidar_custom.py
 px4_lidarmsg_publisher/__init__.py
 px4_lidarmsg_publisher/lidar_msg_pub.py
 resource/px4_lidarmsg_publisher

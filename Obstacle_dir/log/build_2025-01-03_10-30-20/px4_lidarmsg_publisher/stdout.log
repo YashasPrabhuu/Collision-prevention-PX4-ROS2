@@ -1,0 +1,38 @@
+running egg_info
+creating ../../build/px4_lidarmsg_publisher/px4_lidarmsg_publisher.egg-info
+writing ../../build/px4_lidarmsg_publisher/px4_lidarmsg_publisher.egg-info/PKG-INFO
+writing dependency_links to ../../build/px4_lidarmsg_publisher/px4_lidarmsg_publisher.egg-info/dependency_links.txt
+writing entry points to ../../build/px4_lidarmsg_publisher/px4_lidarmsg_publisher.egg-info/entry_points.txt
+writing requirements to ../../build/px4_lidarmsg_publisher/px4_lidarmsg_publisher.egg-info/requires.txt
+writing top-level names to ../../build/px4_lidarmsg_publisher/px4_lidarmsg_publisher.egg-info/top_level.txt
+writing manifest file '../../build/px4_lidarmsg_publisher/px4_lidarmsg_publisher.egg-info/SOURCES.txt'
+reading manifest file '../../build/px4_lidarmsg_publisher/px4_lidarmsg_publisher.egg-info/SOURCES.txt'
+writing manifest file '../../build/px4_lidarmsg_publisher/px4_lidarmsg_publisher.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/build/px4_lidarmsg_publisher/build
+creating /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/build/px4_lidarmsg_publisher/build/lib
+creating /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/build/px4_lidarmsg_publisher/build/lib/px4_lidarmsg_publisher
+copying px4_lidarmsg_publisher/__init__.py -> /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/build/px4_lidarmsg_publisher/build/lib/px4_lidarmsg_publisher
+copying px4_lidarmsg_publisher/Lidar_custom.py -> /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/build/px4_lidarmsg_publisher/build/lib/px4_lidarmsg_publisher
+copying px4_lidarmsg_publisher/lidar_msg_pub.py -> /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/build/px4_lidarmsg_publisher/build/lib/px4_lidarmsg_publisher
+running install
+running install_lib
+creating /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_lidarmsg_publisher/lib/python3.10/site-packages/px4_lidarmsg_publisher
+copying /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/build/px4_lidarmsg_publisher/build/lib/px4_lidarmsg_publisher/__init__.py -> /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_lidarmsg_publisher/lib/python3.10/site-packages/px4_lidarmsg_publisher
+copying /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/build/px4_lidarmsg_publisher/build/lib/px4_lidarmsg_publisher/Lidar_custom.py -> /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_lidarmsg_publisher/lib/python3.10/site-packages/px4_lidarmsg_publisher
+copying /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/build/px4_lidarmsg_publisher/build/lib/px4_lidarmsg_publisher/lidar_msg_pub.py -> /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_lidarmsg_publisher/lib/python3.10/site-packages/px4_lidarmsg_publisher
+byte-compiling /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_lidarmsg_publisher/lib/python3.10/site-packages/px4_lidarmsg_publisher/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_lidarmsg_publisher/lib/python3.10/site-packages/px4_lidarmsg_publisher/Lidar_custom.py to Lidar_custom.cpython-310.pyc
+byte-compiling /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_lidarmsg_publisher/lib/python3.10/site-packages/px4_lidarmsg_publisher/lidar_msg_pub.py to lidar_msg_pub.cpython-310.pyc
+running install_data
+creating /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_lidarmsg_publisher/share/ament_index
+creating /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_lidarmsg_publisher/share/ament_index/resource_index
+creating /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_lidarmsg_publisher/share/ament_index/resource_index/packages
+copying resource/px4_lidarmsg_publisher -> /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_lidarmsg_publisher/share/ament_index/resource_index/packages
+copying package.xml -> /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_lidarmsg_publisher/share/px4_lidarmsg_publisher
+running install_egg_info
+Copying ../../build/px4_lidarmsg_publisher/px4_lidarmsg_publisher.egg-info to /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_lidarmsg_publisher/lib/python3.10/site-packages/px4_lidarmsg_publisher-0.0.0-py3.10.egg-info
+running install_scripts
+Installing lidar_px4msg = px4_lidarmsg_publisher.lidar_msg_pub:mainlidar_pub_2 script to /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_lidarmsg_publisher/lib/px4_lidarmsg_publisher
+writing list of installed files to '/home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/build/px4_lidarmsg_publisher/install.log'
