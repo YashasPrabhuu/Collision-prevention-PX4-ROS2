@@ -1,4 +1,0 @@
-import sys
-if sys.prefix == '/usr':
-    sys.real_prefix = sys.prefix
-    sys.prefix = sys.exec_prefix = '/home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_lidarmsg_publisher'
