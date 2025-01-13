@@ -22,6 +22,7 @@ setup(
         'console_scripts': [
             'lidar_px4msg = px4_lidarmsg_publisher.lidar_msg_pub:main',
             'lidar_pub_2 = px4_lidarmsg_publisher.Lidar_custom:main',
+            'Lidar_trouble = px4_lidarmsg_publisher.LIdartroubleshoot:main',
         ],
     },
 )
