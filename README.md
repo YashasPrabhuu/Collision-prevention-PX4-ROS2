@@ -1,4 +1,4 @@
-# Obstacle-avoidance-drone
+# Collision Prevention Implementation
 Implementation of ROS2 on PX4 platform to detect Obstacles and avoid them using a 2d-lidar.
 ## Hardware used
 - LD-06 lidar
@@ -17,10 +17,9 @@ Implementation of ROS2 on PX4 platform to detect Obstacles and avoid them using 
 ### Wiring setup 
 - Refer:https://docs.px4.io/main/en/companion_computer/pixhawk_rpi.html
 ## Folder structure and Software setup
-- The following steps show how to install and setup Ubuntu 22.04 on the RPi. Note that ROS 2 versions target particular Ubuntu versions. We're using Ubuntu 22.04 to match ROS 2 "Humble", so if you're working with ROS 2 "Foxy" you would instead install Ubuntu 20.04.
-
+- The following steps show how to install and set up Ubuntu 22.04 on the RPi-4
 - Install Ubuntu 22.04 onto the RPi:
-- Install raspi-config:
+- Open a new terminal and install raspi-config:
   ```bash
     sudo apt update
     sudo apt upgrade
@@ -53,13 +52,12 @@ Implementation of ROS2 on PX4 platform to detect Obstacles and avoid them using 
   cd /
   ls /dev/ttyAMA0
 
-The result of the command should include the RX/TX connection /dev/ttyAMA0 (note that this serial port is also available as /dev/serial0).
-
+- The result of the command should include the RX/TX connection /dev/ttyAMA0 (note that this serial port is also available as /dev/serial0).
 The RPi is now setup to work with RPi and communicate using the /dev/ttyAMA0 serial port. Note that we'll install more software in the following sections to work with MAVLink and ROS 2.
 
-
+- Open a new terminal and follow the instructions to set up the file structure.  
 - Install and set up ROS2 humble base version.
-- The following folder structure is important to avoid dependency issues.
+- The following folder structure is important to avoid dependency issues and should be created in the home directory.
 - Setting up Micro-XRCE-DDS-Agent
   ```bash
   git clone https://github.com/eProsima/Micro-XRCE-DDS-Agent.git
@@ -87,25 +85,35 @@ The RPi is now setup to work with RPi and communicate using the /dev/ttyAMA0 ser
   source /opt/ros/humble/setup.bash
   ros2 topic list
 
+- Create your ROS2 workspace to execute the Collision prevention node(Python).
+  ```bash
+  mkdir -p ros2_ws/src
+  cd ros2_ws/src
+  ros2 pkg create your_package_name --build-type ament_python
+  cd your_package_name 
+  #Under your package cd to your_package_name
+  git clone the following repos.
+  px4_msgs
+  this repo
+
+  
+
 ## Simulation setup FOR obstacle detection using 2D lidar.
 - OS: ubuntu 22.04 
 - Install and set up ROS2 humble.
 - The following folder structure is important to avoid dependency issues.
-- - Setting up PX4 folder
+- Setting up PX4 folder
   ```bash
   cd ~/Obstacle_Avoidance
   git clone https://github.com/PX4/PX4-Autopilot.git --recursive
   bash ./PX4-Autopilot/Tools/setup/ubuntu.sh
   cd PX4-Autopilot/
   make px4_sitl
-- 
-
 - Open a new terminal and change to directory PX4 and execute the following command.
   ```bash
   make px4_sitl gz_x500_lidar_2d
 
 ![Screenshot from 2025-01-03 15-02-04](https://github.com/user-attachments/assets/ca7a81c3-8a99-4c86-9cb0-5b00440a3b5d)
-
 
 - Open another terminal change the directory to the Micro XRCE directory and execute the following command.
   ```bash
