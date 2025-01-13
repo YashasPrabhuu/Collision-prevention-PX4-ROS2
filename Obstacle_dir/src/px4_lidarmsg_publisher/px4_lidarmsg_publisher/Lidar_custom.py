@@ -13,7 +13,7 @@ class lidarPublisher(Node):
         #Defining publisher for publishing lidar data
         self.publisher_ = self.create_publisher(ObstacleDistance, '/fmu/in/obstacle_distance', 10)
         #Defining callback timer to callback publisher method
-        self.timer = self.create_timer(0.1,self.lidar_callback)
+        self.timer = self.create_timer(0.01,self.lidar_callback)
         #Defining subscriber to subscribe incoming scan data from LD-06 lidar
         self.subscription_ = self.create_subscription(LaserScan,'/scan',self.scan_data,qos_profile)
 
@@ -31,8 +31,8 @@ class lidarPublisher(Node):
         self.Laser_data_filter = self.Laser_data_filter[:72]
         self.Laser_data_filter = [int(value) for value in self.Laser_data_filter]
                 
-        self.get_logger().info(f'Scan data from laser:{len(self.Laser_data_filter)}')
-        self.get_logger().info(f'filtered Scan data from laser:{(self.Laser_data_filter)}')
+        #self.get_logger().info(f'Scan data from laser:{len(self.Laser_data_filter)}')
+        #self.get_logger().info(f'filtered Scan data from laser:{(self.Laser_data_filter)}')
         
     
     def lidar_callback(self):
