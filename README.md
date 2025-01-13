@@ -16,7 +16,7 @@ Implementation of ROS2 on PX4 platform to detect Obstacles and avoid them using 
 ## Procedure and setup of companion computer
 ### Wiring setup 
 - Refer:https://docs.px4.io/main/en/companion_computer/pixhawk_rpi.html
-## Folder structure and Software setup
+### Folder structure and Software setup
 - The following steps show how to install and set up Ubuntu 22.04 on the RPi-4
 - Install Ubuntu 22.04 onto the RPi:
 - Open a new terminal and install raspi-config:
@@ -29,11 +29,11 @@ Implementation of ROS2 on PX4 platform to detect Obstacles and avoid them using 
     ```bash
     sudo raspi-config
 
-- Go to the Interface Option and then click Serial Port.
+  - Go to the **Interface** Option and then click **Serial Port**.
 
-  - Select No to disable serial login shell.
-  - Select Yes to enable the serial interface.
-  - Click Finish and restart the RPi.
+  - Select **No** to disable the serial login shell.
+  - Select **Yes** to enable the serial interface.
+  - Click **Finish** and restart the RPi.
 
 - Open the firmware boot configuration file in the nano editor on RPi:
   ```bash
