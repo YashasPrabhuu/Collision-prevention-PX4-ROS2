@@ -1,0 +1,49 @@
+import rclpy
+from rclpy.node import Node
+from sensor_msgs.msg import LaserScan
+from rclpy.qos import QoSProfile
+#from px4_msgs.msg import ObstacleDistance
+import math
+
+class lidarPublisher(Node):
+    def __init__(self):
+        super().__init__('Lidar_publisher')
+        # Subscription to /detections topic
+        qos_profile = QoSProfile(depth=10)
+        #Defining publisher for publishing lidar data
+        #self.publisher_ = self.create_publisher(ObstacleDistance, '/fmu/in/obstacle_distance', 10)
+        #Defining callback timer to callback publisher method
+        #self.timer = self.create_timer(0.1,self.lidar_callback)
+        #Defining subscriber to subscribe incoming scan data from LD-06 lidar
+        self.subscription_ = self.create_subscription(LaserScan,'/scan',self.scan_data,qos_profile)
+
+        #Empty array to store laser values at every 5 degrees increment
+        self.Laser_data_filter = []
+
+    def scan_data(self,msg):
+        scan_data = msg.ranges
+        
+        self.Laser_data_filter = [scan_data[i] for i in range(0, len(scan_data), 6)]
+        for i in range(len(self.Laser_data_filter)):
+            if math.isnan(self.Laser_data_filter[i]): 
+                self.Laser_data_filter[i] = 2500 #max range of the lidar in cms
+        
+        self.Laser_data_filter = self.Laser_data_filter[:72]
+        self.Laser_data_filter = [int(value) for value in self.Laser_data_filter]
+        self.get_logger().info(f"distance:{scan_data[0]}")
+                
+        #self.get_logger().info(f'Scan data from laser:{len(self.Laser_data_filter)}')
+        #self.get_logger().info(f'filtered Scan data from laser:{(self.Laser_data_filter)}')
+    
+
+def main(args=None):
+    rclpy.init(args=args)
+    node = lidarPublisher()
+    rclpy.spin(node)
+    node.destroy_node()
+    rclpy.shutdown()
+
+
+if __name__ == '__main__':
+    main()
+
