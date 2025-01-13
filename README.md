@@ -85,18 +85,26 @@ The RPi is now setup to work with RPi and communicate using the /dev/ttyAMA0 ser
   source /opt/ros/humble/setup.bash
   ros2 topic list
 
-- Create your ROS2 workspace to execute the Collision prevention node(Python).
+- Create your ROS2 workspace to execute the Collision prevention node(Python), this step applies to both on the Rpi and on the PC.
   ```bash
   mkdir -p ros2_ws/src
   cd ros2_ws/src
   ros2 pkg create your_package_name --build-type ament_python
   cd your_package_name 
-  #Under your package cd to your_package_name
-  git clone the following repos.
-  px4_msgs
-  this repo
+  #Under your package cd to your_package_nam and git clone the following repo.
+  git clone https://github.com/PX4/px4_msgs.git
+  #head to root directory 
+  cd ..
+  source /opt/ros/humble/setup.bash
+  colcon build
 
-  
+- Open a new terminal and source the environment.
+  ```bash
+  cd ros2_ws
+  source /opt/ros/humble/setup.bash
+  source install/local_setup.bash
+  #To launch your node
+  ros2 run your package your node
 
 ## Simulation setup FOR obstacle detection using 2D lidar.
 - OS: ubuntu 22.04 
