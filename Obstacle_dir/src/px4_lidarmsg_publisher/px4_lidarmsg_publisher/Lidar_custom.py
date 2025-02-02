@@ -29,14 +29,17 @@ class lidarPublisher(Node):
                     self.Laser_data_filter[i] = 25 #max range of the lidar in meters
             
             self.Laser_data_filter = self.Laser_data_filter[:72]
-            self.Laser_data_filter = [int(value*100) for value in self.Laser_data_filter]
+            self.Laser_data_filter = [int(value*100) for value in self.Laser_data_filter] #Converting into cms
         else:
             self.get_logger().warning('data not received on /scan topic.')
 
                 
         #self.get_logger().info(f'Scan data from laser:{len(self.Laser_data_filter)}')
         #self.get_logger().info(f'filtered Scan data from laser:{(self.Laser_data_filter)}')
-        
+    
+    #Implementing filter to filter out the lidar data points which are outbound
+    def MVG_filter(self):
+
     
     def lidar_callback(self):
         if self.Laser_data_filter: 
@@ -54,6 +57,7 @@ class lidarPublisher(Node):
             self.publisher_.publish(msg)
         else:
             self.get_logger().warning('No laser data received yet; skipping publish.')
+
 
       
             

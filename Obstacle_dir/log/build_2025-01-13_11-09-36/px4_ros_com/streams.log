@@ -1,0 +1,147 @@
+[0.158s] Invoking command in '/home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/build/px4_ros_com': AMENT_PREFIX_PATH=/home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/src/px4_ros_com -DCMAKE_INSTALL_PREFIX=/home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com
+[0.200s] -- The C compiler identification is GNU 11.4.0
+[0.239s] -- The CXX compiler identification is GNU 11.4.0
+[0.244s] -- Detecting C compiler ABI info
+[0.299s] -- Detecting C compiler ABI info - done
+[0.302s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.302s] -- Detecting C compile features
+[0.303s] -- Detecting C compile features - done
+[0.304s] -- Detecting CXX compiler ABI info
+[0.364s] -- Detecting CXX compiler ABI info - done
+[0.368s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.368s] -- Detecting CXX compile features
+[0.369s] -- Detecting CXX compile features - done
+[0.370s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.464s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.516s] -- Found builtin_interfaces: 1.2.1 (/opt/ros/humble/share/builtin_interfaces/cmake)
+[0.535s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.538s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.543s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.549s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.558s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.567s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[0.575s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[0.576s] -- Found geometry_msgs: 4.2.4 (/opt/ros/humble/share/geometry_msgs/cmake)
+[0.599s] -- Found px4_msgs: 2.0.1 (/home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_msgs/share/px4_msgs/cmake)
+[0.607s] -- Found rclcpp: 16.0.11 (/opt/ros/humble/share/rclcpp/cmake)
+[0.640s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.643s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.727s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.748s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.777s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.785s] -- Looking for pthread.h
+[0.842s] -- Looking for pthread.h - found
+[0.842s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.902s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.903s] -- Found Threads: TRUE  
+[0.938s] -- Found sensor_msgs: 4.2.4 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.951s] -- Found rclpy: 3.3.15 (/opt/ros/humble/share/rclpy/cmake)
+[0.956s] -- Found ament_lint_auto: 0.12.11 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.020s] -- Added test 'copyright' to check source files copyright and LICENSE
+[1.023s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.024s] -- Configured cppcheck include dirs: /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/src/px4_ros_com/include;$<BUILD_INTERFACE:/home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/src/px4_ros_com/include/px4_ros_com>
+[1.024s] -- Configured cppcheck exclude dirs and/or files: 
+[1.027s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[1.027s] -- Configured cpplint exclude dirs and/or files: 
+[1.028s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.029s] -- Added test 'lint_cmake' to check CMake code style
+[1.030s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1.034s] -- Added test 'uncrustify' to check C / C++ code style
+[1.034s] -- Configured uncrustify additional arguments: 
+[1.034s] -- Added test 'xmllint' to check XML markup files
+[1.036s] -- Configuring done
+[1.050s] -- Generating done
+[1.056s] -- Build files have been written to: /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/build/px4_ros_com
+[1.063s] Invoked command in '/home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/build/px4_ros_com' returned '0': AMENT_PREFIX_PATH=/home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/src/px4_ros_com -DCMAKE_INSTALL_PREFIX=/home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com
+[1.065s] Invoking command in '/home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/build/px4_ros_com': AMENT_PREFIX_PATH=/home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/build/px4_ros_com -- -j16 -l16
+[1.110s] [ 50%] [32mBuilding CXX object CMakeFiles/frame_transforms.dir/src/lib/frame_transforms.cpp.o[0m
+[1.110s] [ 50%] [32mBuilding CXX object CMakeFiles/offboard_control.dir/src/examples/offboard/offboard_control.cpp.o[0m
+[1.110s] [ 50%] [32mBuilding CXX object CMakeFiles/debug_vect_advertiser.dir/src/examples/advertisers/debug_vect_advertiser.cpp.o[0m
+[1.110s] [ 50%] [32mBuilding CXX object CMakeFiles/sensor_combined_listener.dir/src/examples/listeners/sensor_combined_listener.cpp.o[0m
+[1.110s] [ 50%] [32mBuilding CXX object CMakeFiles/vehicle_gps_position_listener.dir/src/examples/listeners/vehicle_gps_position_listener.cpp.o[0m
+[1.110s] [ 50%] [32mBuilding CXX object CMakeFiles/offboard_control_srv.dir/src/examples/offboard/offboard_control_srv.cpp.o[0m
+[1.117s] [ 50%] Built target ament_cmake_python_copy_px4_ros_com
+[1.274s] running egg_info
+[1.274s] creating px4_ros_com.egg-info
+[1.274s] writing px4_ros_com.egg-info/PKG-INFO
+[1.274s] writing dependency_links to px4_ros_com.egg-info/dependency_links.txt
+[1.274s] writing top-level names to px4_ros_com.egg-info/top_level.txt
+[1.274s] writing manifest file 'px4_ros_com.egg-info/SOURCES.txt'
+[1.276s] reading manifest file 'px4_ros_com.egg-info/SOURCES.txt'
+[1.276s] writing manifest file 'px4_ros_com.egg-info/SOURCES.txt'
+[1.303s] [ 50%] Built target ament_cmake_python_build_px4_ros_com_egg
+[4.078s] [ 58%] [32m[1mLinking CXX executable debug_vect_advertiser[0m
+[4.241s] [ 58%] Built target debug_vect_advertiser
+[4.538s] [ 66%] [32m[1mLinking CXX executable offboard_control[0m
+[4.706s] [ 66%] Built target offboard_control
+[5.143s] [ 75%] [32m[1mLinking CXX executable offboard_control_srv[0m
+[5.298s] [ 75%] Built target offboard_control_srv
+[5.846s] [ 83%] [32m[1mLinking CXX shared library libframe_transforms.so[0m
+[6.057s] [ 83%] Built target frame_transforms
+[6.512s] [ 91%] [32m[1mLinking CXX executable vehicle_gps_position_listener[0m
+[6.519s] [100%] [32m[1mLinking CXX executable sensor_combined_listener[0m
+[6.732s] [100%] Built target vehicle_gps_position_listener
+[6.747s] [100%] Built target sensor_combined_listener
+[6.757s] Invoked command in '/home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/build/px4_ros_com' returned '0': AMENT_PREFIX_PATH=/home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/build/px4_ros_com -- -j16 -l16
+[6.759s] Invoking command in '/home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/build/px4_ros_com': AMENT_PREFIX_PATH=/home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/build/px4_ros_com
+[6.764s] -- Install configuration: ""
+[6.765s] -- Installing: /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/lib/px4_ros_com/sensor_combined_listener
+[6.767s] -- Set runtime path of "/home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/lib/px4_ros_com/sensor_combined_listener" to ""
+[6.768s] -- Installing: /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/lib/px4_ros_com/vehicle_gps_position_listener
+[6.770s] -- Set runtime path of "/home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/lib/px4_ros_com/vehicle_gps_position_listener" to ""
+[6.770s] -- Installing: /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/lib/px4_ros_com/debug_vect_advertiser
+[6.771s] -- Set runtime path of "/home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/lib/px4_ros_com/debug_vect_advertiser" to ""
+[6.771s] -- Installing: /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/lib/px4_ros_com/offboard_control
+[6.773s] -- Set runtime path of "/home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/lib/px4_ros_com/offboard_control" to ""
+[6.773s] -- Installing: /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/lib/px4_ros_com/offboard_control_srv
+[6.774s] -- Set runtime path of "/home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/lib/px4_ros_com/offboard_control_srv" to ""
+[6.774s] -- Installing: /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/share/px4_ros_com/environment/library_path.sh
+[6.774s] -- Installing: /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/share/px4_ros_com/environment/library_path.dsv
+[6.774s] -- Installing: /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/include/px4_ros_com
+[6.774s] -- Installing: /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/include/px4_ros_com/frame_transforms.h
+[6.774s] -- Installing: /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/lib/libframe_transforms.so
+[6.777s] -- Set runtime path of "/home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/lib/libframe_transforms.so" to ""
+[6.778s] -- Installing: /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/share/px4_ros_com//launch
+[6.778s] -- Installing: /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/share/px4_ros_com//launch/sensor_combined_listener.launch.py
+[6.778s] -- Installing: /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/share/px4_ros_com//launch/offboard_control_launch.yaml
+[6.778s] -- Installing: /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/share/px4_ros_com//test
+[6.778s] -- Installing: /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/share/px4_ros_com//test/__init__.py
+[6.778s] -- Installing: /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/share/px4_ros_com//test/test_output.py
+[6.778s] -- Installing: /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/share/px4_ros_com//test/test_input.py
+[6.779s] -- Installing: /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/share/px4_ros_com//test/pipeline_io_test.py
+[6.779s] -- Installing: /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/share/px4_ros_com/environment/pythonpath.sh
+[6.779s] -- Installing: /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/share/px4_ros_com/environment/pythonpath.dsv
+[6.779s] -- Installing: /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/local/lib/python3.10/dist-packages/px4_ros_com-0.1.0-py3.10.egg-info
+[6.779s] -- Installing: /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/local/lib/python3.10/dist-packages/px4_ros_com-0.1.0-py3.10.egg-info/PKG-INFO
+[6.779s] -- Installing: /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/local/lib/python3.10/dist-packages/px4_ros_com-0.1.0-py3.10.egg-info/dependency_links.txt
+[6.779s] -- Installing: /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/local/lib/python3.10/dist-packages/px4_ros_com-0.1.0-py3.10.egg-info/top_level.txt
+[6.780s] -- Installing: /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/local/lib/python3.10/dist-packages/px4_ros_com-0.1.0-py3.10.egg-info/SOURCES.txt
+[6.780s] -- Installing: /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/local/lib/python3.10/dist-packages/px4_ros_com
+[6.780s] -- Installing: /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/local/lib/python3.10/dist-packages/px4_ros_com/module_to_import.py
+[6.780s] -- Installing: /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/local/lib/python3.10/dist-packages/px4_ros_com/__init__.py
+[6.800s] Listing '/home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/local/lib/python3.10/dist-packages/px4_ros_com'...
+[6.800s] Compiling '/home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/local/lib/python3.10/dist-packages/px4_ros_com/__init__.py'...
+[6.800s] Compiling '/home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/local/lib/python3.10/dist-packages/px4_ros_com/module_to_import.py'...
+[6.803s] -- Installing: /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/lib/px4_ros_com/offboard_control.py
+[6.804s] -- Installing: /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/share/ament_index/resource_index/package_run_dependencies/px4_ros_com
+[6.804s] -- Installing: /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/share/ament_index/resource_index/parent_prefix_path/px4_ros_com
+[6.804s] -- Installing: /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/share/px4_ros_com/environment/ament_prefix_path.sh
+[6.804s] -- Installing: /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/share/px4_ros_com/environment/ament_prefix_path.dsv
+[6.804s] -- Installing: /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/share/px4_ros_com/environment/path.sh
+[6.804s] -- Installing: /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/share/px4_ros_com/environment/path.dsv
+[6.804s] -- Installing: /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/share/px4_ros_com/local_setup.bash
+[6.804s] -- Installing: /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/share/px4_ros_com/local_setup.sh
+[6.804s] -- Installing: /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/share/px4_ros_com/local_setup.zsh
+[6.804s] -- Installing: /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/share/px4_ros_com/local_setup.dsv
+[6.805s] -- Installing: /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/share/px4_ros_com/package.dsv
+[6.805s] -- Installing: /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/share/ament_index/resource_index/packages/px4_ros_com
+[6.805s] -- Installing: /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/share/px4_ros_com/cmake/export_frame_transformsExport.cmake
+[6.805s] -- Installing: /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/share/px4_ros_com/cmake/export_frame_transformsExport-noconfig.cmake
+[6.805s] -- Installing: /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/share/px4_ros_com/cmake/ament_cmake_export_dependencies-extras.cmake
+[6.805s] -- Installing: /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/share/px4_ros_com/cmake/ament_cmake_export_targets-extras.cmake
+[6.805s] -- Installing: /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/share/px4_ros_com/cmake/ament_cmake_export_include_directories-extras.cmake
+[6.805s] -- Installing: /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/share/px4_ros_com/cmake/ament_cmake_export_libraries-extras.cmake
+[6.805s] -- Installing: /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/share/px4_ros_com/cmake/px4_ros_comConfig.cmake
+[6.805s] -- Installing: /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/share/px4_ros_com/cmake/px4_ros_comConfig-version.cmake
+[6.806s] -- Installing: /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_ros_com/share/px4_ros_com/package.xml
+[6.808s] Invoked command in '/home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/build/px4_ros_com' returned '0': AMENT_PREFIX_PATH=/home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/build/px4_ros_com
