@@ -93,7 +93,8 @@ The RPi is now setup to work with RPi and communicate using the /dev/ttyAMA0 ser
   cd PX4_collision_prevention
   #Under your package cd to your_package_nam and git clone the following repo.
   git clone https://github.com/PX4/px4_msgs.git
-  #head to root directory 
+  git clone https://github.com/YashasPrabhuu/Collision-prevention-PX4-ROS2.git
+  #head to root of your current directory 
   cd ..
   source /opt/ros/humble/setup.bash
   colcon build
@@ -116,10 +117,9 @@ The RPi is now setup to work with RPi and communicate using the /dev/ttyAMA0 ser
 - Open a new terminal and source the environment.
   ```bash
   cd ros2_ws
-  source /opt/ros/humble/setup.bash
   source install/local_setup.bash
   #To launch your node
-  ros2 run your package your node
+  ros2 run px4_lidarmsg_publisher lidardata 
 
 ## Simulation setup for obstacle detection using 2D lidar.
 - OS: ubuntu 22.04 
