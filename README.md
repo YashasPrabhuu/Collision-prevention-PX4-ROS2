@@ -89,14 +89,29 @@ The RPi is now setup to work with RPi and communicate using the /dev/ttyAMA0 ser
   ```bash
   mkdir -p ros2_ws/src
   cd ros2_ws/src
-  ros2 pkg create your_package_name --build-type ament_python
-  cd your_package_name 
+  ros2 pkg create PX4_collision_prevention --build-type ament_python
+  cd PX4_collision_prevention
   #Under your package cd to your_package_nam and git clone the following repo.
   git clone https://github.com/PX4/px4_msgs.git
   #head to root directory 
   cd ..
   source /opt/ros/humble/setup.bash
   colcon build
+
+- Cloning LD-06 lidar ROS2 driver.
+ ```bash
+cd root
+git clone https://github.com/ldrobotSensorTeam/ldlidar_stl_ros2.git
+cd ldlidar_ros2_ws
+source install/setup.bash
+#Run the following command to launch the node to get the scan data on the topic named"/scan"
+ros2 launch ldlidar_stl_ros2 ld06.launch.py
+#If the node launches wothout any error,then the data is published on the scan topic.
+#Check the following by running the following command in an another terminal
+ros2 topic list | grep /scan
+#To see the distance and intensities msgs run the following command
+ros2 topic echo /scan
+ 
 
 - Open a new terminal and source the environment.
   ```bash
@@ -106,7 +121,7 @@ The RPi is now setup to work with RPi and communicate using the /dev/ttyAMA0 ser
   #To launch your node
   ros2 run your package your node
 
-## Simulation setup FOR obstacle detection using 2D lidar.
+## Simulation setup for obstacle detection using 2D lidar.
 - OS: ubuntu 22.04 
 - Install and set up ROS2 humble.
 - The following folder structure is important to avoid dependency issues.
