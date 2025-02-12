@@ -12,6 +12,12 @@ Implementation of ROS2 on PX4 platform to detect Obstacles and avoid them using 
     MAV_1_CONFIG = TELEM2
     UXRCE_DDS_CFG = 0 (Disabled)
     SER_TEL2_BAUD = 57600
+  #Following paramaters are to enable collision prevention
+  CP_DIST =
+  CP_DELAY =
+  CP_GUIDE_ANG =
+  CP_GO_NO_DATA =
+  MPC_POS_MODE =
 
 ## Procedure and setup of companion computer
 ### Wiring setup 
