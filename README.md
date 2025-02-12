@@ -99,18 +99,18 @@ The RPi is now setup to work with RPi and communicate using the /dev/ttyAMA0 ser
   colcon build
 
 - Cloning LD-06 lidar ROS2 driver.
- ```bash
-cd root
-git clone https://github.com/ldrobotSensorTeam/ldlidar_stl_ros2.git
-cd ldlidar_ros2_ws
-source install/setup.bash
-#Run the following command to launch the node to get the scan data on the topic named"/scan"
-ros2 launch ldlidar_stl_ros2 ld06.launch.py
-#If the node launches wothout any error,then the data is published on the scan topic.
-#Check the following by running the following command in an another terminal
-ros2 topic list | grep /scan
-#To see the distance and intensities msgs run the following command
-ros2 topic echo /scan
+   ```bash
+  cd root
+  git clone https://github.com/ldrobotSensorTeam/ldlidar_stl_ros2.git
+  cd ldlidar_ros2_ws
+  source install/setup.bash
+  #Run the following command to launch the node to get the scan data on the topic named"/scan"
+  ros2 launch ldlidar_stl_ros2 ld06.launch.py
+  #If the node launches wothout any error,then the data is published on the scan topic.
+  #Check the following by running the following command in an another terminal
+  ros2 topic list | grep /scan
+  #To see the distance and intensities msgs run the following command
+  ros2 topic echo /scan
  
 
 - Open a new terminal and source the environment.
@@ -127,7 +127,8 @@ ros2 topic echo /scan
 - The following folder structure is important to avoid dependency issues.
 - Setting up PX4 folder
   ```bash
-  cd ~/Obstacle_Avoidance
+  mkdir Collision_prevention
+  cd Collision_prevention
   git clone https://github.com/PX4/PX4-Autopilot.git --recursive
   bash ./PX4-Autopilot/Tools/setup/ubuntu.sh
   cd PX4-Autopilot/
@@ -138,8 +139,21 @@ ros2 topic echo /scan
 
 ![Screenshot from 2025-01-03 15-02-04](https://github.com/user-attachments/assets/ca7a81c3-8a99-4c86-9cb0-5b00440a3b5d)
 
-- Open another terminal change the directory to the Micro XRCE directory and execute the following command.
+- Install MicroXRCE agent to communicate between PX4 and companion computer/ Laptop, change the directory to the Micro XRCE directory and execute the following command.
   ```bash
+  cd Collision_prevention
+  git clone https://github.com/eProsima/Micro-XRCE-DDS-Agent.git
+  cd Micro-XRCE-DDS-Agent
+  mkdir build
+  cd build
+  cmake ..
+  make
+  sudo make install
+  sudo ldconfig /usr/local/lib/
+  #After the above step if you are not in the root of Micro-XRCE-DDS-Agent folder the run the following command.
+  
+  cd Micro-XRCE-DDS-Agent
+  #STart the agent
   MicroXRCEAgent udp4 -p 8888
 
 - Open Q-ground control and check that the connection between Gazebo sim and the QGC is established.
