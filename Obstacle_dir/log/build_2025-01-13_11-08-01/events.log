@@ -1,7 +1,0 @@
-[0.000000] (-) TimerEvent: {}
-[0.000194] (-) JobUnselected: {'identifier': 'px4_msgs'}
-[0.000264] (-) JobUnselected: {'identifier': 'px4_ros_com'}
-[0.000303] (px4_lidarmsg_publisher) JobQueued: {'identifier': 'px4_lidarmsg_publisher', 'dependencies': OrderedDict([('px4_msgs', '/home/nightfury/Obstacle_Avoidance/Obstacle-avoidance-drone/Obstacle_dir/install/px4_msgs')])}
-[0.000335] (px4_lidarmsg_publisher) JobStarted: {'identifier': 'px4_lidarmsg_publisher'}
-[0.004722] (px4_lidarmsg_publisher) JobEnded: {'identifier': 'px4_lidarmsg_publisher', 'rc': 1}
-[0.015382] (-) EventReactorShutdown: {}
