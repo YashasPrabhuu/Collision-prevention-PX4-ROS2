@@ -1,0 +1,17 @@
+[0.401s] Invoking command in '/home/nightfury/obstacle_avoidance/Collision-prevention-PX4-ROS2/Obstacle_dir/build/px4_lidarmsg_publisher': PYTHONPATH=/home/nightfury/obstacle_avoidance/Collision-prevention-PX4-ROS2/Obstacle_dir/build/px4_lidarmsg_publisher/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/nightfury/obstacle_avoidance/Collision-prevention-PX4-ROS2/Obstacle_dir/install/px4_lidarmsg_publisher/lib/python3.10/site-packages: /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/nightfury/obstacle_avoidance/Collision-prevention-PX4-ROS2/Obstacle_dir/build/px4_lidarmsg_publisher/build --no-deps symlink_data
+[0.573s] running develop
+[0.661s] running egg_info
+[0.667s] writing px4_lidarmsg_publisher.egg-info/PKG-INFO
+[0.667s] writing dependency_links to px4_lidarmsg_publisher.egg-info/dependency_links.txt
+[0.667s] writing entry points to px4_lidarmsg_publisher.egg-info/entry_points.txt
+[0.667s] writing requirements to px4_lidarmsg_publisher.egg-info/requires.txt
+[0.668s] writing top-level names to px4_lidarmsg_publisher.egg-info/top_level.txt
+[0.706s] writing manifest file 'px4_lidarmsg_publisher.egg-info/SOURCES.txt'
+[0.712s] running build_ext
+[0.712s] Creating /home/nightfury/obstacle_avoidance/Collision-prevention-PX4-ROS2/Obstacle_dir/install/px4_lidarmsg_publisher/lib/python3.10/site-packages/px4-lidarmsg-publisher.egg-link (link to .)
+[0.713s] Installing Lidar_trouble script to /home/nightfury/obstacle_avoidance/Collision-prevention-PX4-ROS2/Obstacle_dir/install/px4_lidarmsg_publisher/lib/px4_lidarmsg_publisher
+[0.713s] Installing lidardata script to /home/nightfury/obstacle_avoidance/Collision-prevention-PX4-ROS2/Obstacle_dir/install/px4_lidarmsg_publisher/lib/px4_lidarmsg_publisher
+[0.713s] 
+[0.713s] Installed /home/nightfury/obstacle_avoidance/Collision-prevention-PX4-ROS2/Obstacle_dir/build/px4_lidarmsg_publisher
+[0.714s] running symlink_data
+[0.744s] Invoked command in '/home/nightfury/obstacle_avoidance/Collision-prevention-PX4-ROS2/Obstacle_dir/build/px4_lidarmsg_publisher' returned '0': PYTHONPATH=/home/nightfury/obstacle_avoidance/Collision-prevention-PX4-ROS2/Obstacle_dir/build/px4_lidarmsg_publisher/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/nightfury/obstacle_avoidance/Collision-prevention-PX4-ROS2/Obstacle_dir/install/px4_lidarmsg_publisher/lib/python3.10/site-packages: /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/nightfury/obstacle_avoidance/Collision-prevention-PX4-ROS2/Obstacle_dir/build/px4_lidarmsg_publisher/build --no-deps symlink_data

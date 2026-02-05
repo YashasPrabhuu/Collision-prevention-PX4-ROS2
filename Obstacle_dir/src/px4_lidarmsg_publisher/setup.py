@@ -21,7 +21,8 @@ setup(
     entry_points={
         'console_scripts': [
             'Lidar_trouble = px4_lidarmsg_publisher.lidar_raw:main',
-            'lidardata = px4_lidarmsg_publisher.lidar_data:main'
+            'lidardata = px4_lidarmsg_publisher.lidar_data:main',
+            'ultrasonic = px4_lidarmsg_publisher.ultrasonic_node:main',
         ],
     },
 )

@@ -1,3 +1,4 @@
+colcon_build.rc
 colcon_command_prefix_setup_py.sh
 colcon_command_prefix_setup_py.sh.env
 package.xml
@@ -8,6 +9,7 @@ prefix_override/__pycache__/sitecustomize.cpython-310.pyc
 px4_lidarmsg_publisher/__init__.py
 px4_lidarmsg_publisher/lidar_data.py
 px4_lidarmsg_publisher/lidar_raw.py
+px4_lidarmsg_publisher/ultrasonic_node.py
 px4_lidarmsg_publisher.egg-info/PKG-INFO
 px4_lidarmsg_publisher.egg-info/SOURCES.txt
 px4_lidarmsg_publisher.egg-info/dependency_links.txt
