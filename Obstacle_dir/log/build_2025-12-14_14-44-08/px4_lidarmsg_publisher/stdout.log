@@ -1,0 +1,23 @@
+running develop
+running egg_info
+creating px4_lidarmsg_publisher.egg-info
+writing px4_lidarmsg_publisher.egg-info/PKG-INFO
+writing dependency_links to px4_lidarmsg_publisher.egg-info/dependency_links.txt
+writing entry points to px4_lidarmsg_publisher.egg-info/entry_points.txt
+writing requirements to px4_lidarmsg_publisher.egg-info/requires.txt
+writing top-level names to px4_lidarmsg_publisher.egg-info/top_level.txt
+writing manifest file 'px4_lidarmsg_publisher.egg-info/SOURCES.txt'
+reading manifest file 'px4_lidarmsg_publisher.egg-info/SOURCES.txt'
+writing manifest file 'px4_lidarmsg_publisher.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/nightfury/obstacle_avoidance/Collision-prevention-PX4-ROS2/Obstacle_dir/install/px4_lidarmsg_publisher/lib/python3.10/site-packages/px4-lidarmsg-publisher.egg-link (link to .)
+Installing Lidar_trouble script to /home/nightfury/obstacle_avoidance/Collision-prevention-PX4-ROS2/Obstacle_dir/install/px4_lidarmsg_publisher/lib/px4_lidarmsg_publisher
+Installing lidar_pub_2 script to /home/nightfury/obstacle_avoidance/Collision-prevention-PX4-ROS2/Obstacle_dir/install/px4_lidarmsg_publisher/lib/px4_lidarmsg_publisher
+Installing lidar_px4msg script to /home/nightfury/obstacle_avoidance/Collision-prevention-PX4-ROS2/Obstacle_dir/install/px4_lidarmsg_publisher/lib/px4_lidarmsg_publisher
+Installing lidardata script to /home/nightfury/obstacle_avoidance/Collision-prevention-PX4-ROS2/Obstacle_dir/install/px4_lidarmsg_publisher/lib/px4_lidarmsg_publisher
+
+Installed /home/nightfury/obstacle_avoidance/Collision-prevention-PX4-ROS2/Obstacle_dir/build/px4_lidarmsg_publisher
+running symlink_data
+creating /home/nightfury/obstacle_avoidance/Collision-prevention-PX4-ROS2/Obstacle_dir/install/px4_lidarmsg_publisher/share/ament_index/resource_index/packages
+symbolically linking /home/nightfury/obstacle_avoidance/Collision-prevention-PX4-ROS2/Obstacle_dir/build/px4_lidarmsg_publisher/resource/px4_lidarmsg_publisher -> /home/nightfury/obstacle_avoidance/Collision-prevention-PX4-ROS2/Obstacle_dir/install/px4_lidarmsg_publisher/share/ament_index/resource_index/packages
+symbolically linking /home/nightfury/obstacle_avoidance/Collision-prevention-PX4-ROS2/Obstacle_dir/build/px4_lidarmsg_publisher/package.xml -> /home/nightfury/obstacle_avoidance/Collision-prevention-PX4-ROS2/Obstacle_dir/install/px4_lidarmsg_publisher/share/px4_lidarmsg_publisher

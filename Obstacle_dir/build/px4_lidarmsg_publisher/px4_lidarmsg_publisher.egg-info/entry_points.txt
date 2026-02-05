@@ -1,5 +1,5 @@
 [console_scripts]
-Lidar_trouble = px4_lidarmsg_publisher.LIdartroubleshoot:main
+Lidar_trouble = px4_lidarmsg_publisher.lidar_raw:main
 lidar_pub_2 = px4_lidarmsg_publisher.Lidar_custom:main
 lidar_px4msg = px4_lidarmsg_publisher.lidar_msg_pub:main
-
+lidardata = px4_lidarmsg_publisher.lidar_data:main
