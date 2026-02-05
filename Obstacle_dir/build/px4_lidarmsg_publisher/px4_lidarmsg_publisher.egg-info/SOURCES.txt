@@ -1,4 +1,3 @@
-colcon_build.rc
 colcon_command_prefix_setup_py.sh
 colcon_command_prefix_setup_py.sh.env
 package.xml
@@ -16,4 +15,11 @@ px4_lidarmsg_publisher.egg-info/entry_points.txt
 px4_lidarmsg_publisher.egg-info/requires.txt
 px4_lidarmsg_publisher.egg-info/top_level.txt
 px4_lidarmsg_publisher.egg-info/zip-safe
+px4_lidarmsg_publisher/.vscode/c_cpp_properties.json
+px4_lidarmsg_publisher/.vscode/settings.json
+px4_lidarmsg_publisher/__pycache__/__init__.cpython-310.pyc
+px4_lidarmsg_publisher/__pycache__/lidar_raw.cpython-310.pyc
 resource/px4_lidarmsg_publisher
+share/px4_lidarmsg_publisher/hook/pythonpath_develop.dsv
+share/px4_lidarmsg_publisher/hook/pythonpath_develop.ps1
+share/px4_lidarmsg_publisher/hook/pythonpath_develop.sh
