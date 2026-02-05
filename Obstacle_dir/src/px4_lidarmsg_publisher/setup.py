@@ -20,8 +20,6 @@ setup(
     # tests_require=['pytest'],
     entry_points={
         'console_scripts': [
-            'lidar_px4msg = px4_lidarmsg_publisher.lidar_msg_pub:main',
-            'lidar_pub_2 = px4_lidarmsg_publisher.Lidar_custom:main',
             'Lidar_trouble = px4_lidarmsg_publisher.lidar_raw:main',
             'lidardata = px4_lidarmsg_publisher.lidar_data:main'
         ],
