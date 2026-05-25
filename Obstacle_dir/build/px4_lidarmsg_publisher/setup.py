@@ -1,1 +1,0 @@
-/home/nightfury/obstacle_avoidance/Collision-prevention-PX4-ROS2/Obstacle_dir/src/px4_lidarmsg_publisher/setup.py
