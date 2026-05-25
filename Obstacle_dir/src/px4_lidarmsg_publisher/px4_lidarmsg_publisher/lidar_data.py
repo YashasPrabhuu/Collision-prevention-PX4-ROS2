@@ -15,7 +15,7 @@ class lidarPublisher(Node):
         self.timer = self.create_timer(0.10, self.lidar_callback) #Publishing msgs at 10Hz its the max as we are limited by the frequency at which the LiDAR produces the scan data
         self.subscription_ = self.create_subscription(LaserScan, '/scan', self.scan_data, qos_profile)#Also the LiDAR data publishes at 10Hz.
         self.Laser_data_filter = []
-        self.window_size = 5 #Window size for MVG ,BY increase the size of the window you will smoothen the data further but missout the real values"
+        self.window_size = 5 #Window size for MVG ,by increase the size of the window you will smoothen the data further but missout the real values"
         
     '''Function to obtain scandata of LiDAR that you get by subscribing to the /scan topic ''' 
 
@@ -26,9 +26,7 @@ class lidarPublisher(Node):
                 if math.isnan(self.scan_data[i]): 
                     self.scan_data[i] = 12  # Converting nan values to max range of the lidar in meters
 
-            # self.get_logger().info(f'scandataafternan:{self.scan_data}')
-            # self.Laser_data_filter = self.Laser_data_filter[:455]
-            # self.get_logger().info(f'scandatacappedto455:{len(self.Laser_data_filter)}')
+   
             self.Laser_data_filter = [int(value * 100) for value in  self.scan_data]  #Convert to cm and to int as required by the PX4msg type.
             self.remove_data = self.process_data(self.Laser_data_filter) #Function call for the processed
             self.final_data=np.array(self.remove_data, dtype=np.uint16) #Changing the data tyoe uint16 as required by the PX4msg type.
@@ -47,7 +45,6 @@ class lidarPublisher(Node):
         lst = lst[:455]
         step = len(lst) // num_to_remove  # Compute step size for removal
         data_after_removal=[val for i, val in enumerate(lst) if (i + 1) % step != 0]
-        # self.get_logger().info(f'length after rmoval 23 points=432:{len(data_after_removal)}')
         reseized_value = []
         #For loop to find the min of 6 value
         for i in range(0,len(data_after_removal),6):
@@ -71,7 +68,7 @@ class lidarPublisher(Node):
             filtered_data.append(int(sum(data[start:end]) / (end - start)))
            
         if len(filtered_data) == 72:
-            # self.get_logger().info(f'Distance measured: {filtered_data}')
+        
             return filtered_data
             
 
@@ -93,7 +90,7 @@ class lidarPublisher(Node):
             msg.angle_offset = 0.0
             msg.distances =  self.final_data
 
-            # self.get_logger().info(f'Distance measured: {msg.distances}')
+    
             self.publisher_.publish(msg)
         else:
             self.get_logger().warning('No laser data received yet; skipping publish.')
