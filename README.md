@@ -1,5 +1,7 @@
 # Collision Prevention Implementation
 Implementation of ROS2 on PX4 platform to detect Obstacles and avoid them using a 2d-lidar.
+The Repository also contains a comparison of different obstacle detection sensors used for collision avoidance on drones and their behaviour under dynamic conditions.
+
 ## Hardware used
 - LD-06 lidar
 - RPI-4
